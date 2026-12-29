@@ -2,7 +2,7 @@ openapi: 3.0.3
 info:
   version: 8.20.0
   title: Flux Decentralized Cloud API
-  termsOfService: 'https://cdn.runonflux.io/Flux_Terms_of_Service.pdf'
+  termsOfService: 'https://cloud.runonflux.com/legal/terms'
   contact:
     name: 'InFlux Technologies USA LLC — Flux Development Team'
     email: development@runonflux.com
